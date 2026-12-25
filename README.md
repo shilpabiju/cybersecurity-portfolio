@@ -15,6 +15,8 @@ Developed knowledge of Windows threat detection and security monitoring through 
 ## Platform
 TryHackMe
 
+## Screenshots
+<img width="1892" height="1012" alt="image" src="https://github.com/user-attachments/assets/75c91362-d583-486d-8b6c-24518d3fbb45" />
 
 
 
